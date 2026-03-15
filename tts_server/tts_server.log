@@ -1,0 +1,175 @@
+2025-12-29 09:53:16,260 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 09:53:16,275 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=1 cooldown=2.0s
+2025-12-29 09:58:45,513 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 09:58:45,513 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=2 cooldown=4.0s
+2025-12-29 09:59:00,570 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 09:59:00,570 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=3 cooldown=6.0s
+2025-12-29 09:59:17,237 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 09:59:17,237 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=4 cooldown=8.0s
+2025-12-29 09:59:54,475 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 09:59:54,475 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=5 cooldown=10.0s
+2025-12-29 10:01:11,933 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 10:01:11,933 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=6 cooldown=12.0s
+2025-12-29 10:02:38,639 ERROR [tts_server] TTS synth exception: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+Traceback (most recent call last):
+  File "C:\squat\tts_server\tts_app.py", line 219, in tts
+    client = get_client()
+  File "C:\squat\tts_server\tts_app.py", line 130, in get_client
+    _client = texttospeech.TextToSpeechClient()
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\client.py", line 679, in __init__
+    self._transport = transport_init(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\grpc.py", line 234, in __init__
+    super().__init__(
+  File "C:\squat\venv_firebase\lib\site-packages\google\cloud\texttospeech_v1\services\text_to_speech\transports\base.py", line 105, in __init__
+    credentials, _ = google.auth.default(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 705, in default
+    credentials, project_id = checker()
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 698, in <lambda>
+    lambda: _get_explicit_environ_credentials(quota_project_id=quota_project_id),
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 346, in _get_explicit_environ_credentials
+    credentials, project_id = load_credentials_from_file(
+  File "C:\squat\venv_firebase\lib\site-packages\google\auth\_default.py", line 173, in load_credentials_from_file
+    raise exceptions.DefaultCredentialsError(
+google.auth.exceptions.DefaultCredentialsError: File C:\Users\smart20\Desktop\squat\keys\gyminai-tts-eb197f518d51.json was not found.
+2025-12-29 10:02:38,639 WARNING [tts_server] TTS failure (UNAVAILABLE). fail_streak=7 cooldown=14.0s
+2025-12-29 10:04:33,725 INFO [tts_server] Google TTS client initialized
+2025-12-29 11:58:35,642 INFO [tts_server] Google TTS client initialized
+2025-12-29 14:49:59,385 INFO [tts_server] Google TTS client initialized
+2025-12-29 16:00:01,985 INFO [tts_server] Google TTS client initialized
+2025-12-29 16:49:35,456 INFO [tts_server] Google TTS client initialized
+2025-12-29 17:03:30,114 INFO [tts_server] Google TTS client initialized
+2025-12-29 17:12:54,908 INFO [tts_server] Google TTS client initialized
+2025-12-29 17:14:28,977 INFO [tts_server] Google TTS client initialized
+2025-12-29 17:39:00,124 INFO [tts_server] Google TTS client initialized
+2025-12-29 17:45:20,445 INFO [tts_server] Google TTS client initialized
+2025-12-29 21:27:05,874 INFO [tts_server] Google TTS client initialized
+2025-12-29 21:37:50,944 INFO [tts_server] Google TTS client initialized
+2025-12-29 21:39:22,610 INFO [tts_server] Google TTS client initialized
+2025-12-29 22:50:20,266 INFO [tts_server] Google TTS client initialized
+2025-12-30 00:59:05,626 INFO [tts_server] Google TTS client initialized
+2025-12-30 09:16:02,999 INFO [tts_server] Google TTS client initialized
+2025-12-30 12:01:47,714 INFO [tts_server] Google TTS client initialized
+2025-12-31 12:05:06,380 INFO [tts_server] Google TTS client initialized
+2025-12-31 12:12:12,887 INFO [tts_server] Google TTS client initialized
+2025-12-31 15:35:55,978 INFO [tts_server] Google TTS client initialized
+2025-12-31 16:06:34,141 INFO [tts_server] Google TTS client initialized

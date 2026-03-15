@@ -1,0 +1,21 @@
+# requirements_oneenv_backend_frontend.txt
+# Single-venv option (backend + frontend together).
+# If you hit conflicts, prefer split envs (backend + frontend).
+
+fastapi>=0.110
+uvicorn[standard]>=0.23
+requests>=2.31
+pydantic>=2.5
+
+opencv-python>=4.8
+mediapipe==0.10.20
+protobuf>=4.25.3,<5
+
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+xgboost>=1.7
+matplotlib>=3.7
+
+streamlit>=1.32
+streamlit-autorefresh>=1.0.1

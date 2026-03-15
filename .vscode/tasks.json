@@ -1,0 +1,102 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "TTS Server",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        ". '${workspaceFolder}\\venv_tts\\Scripts\\Activate.ps1'; python -m uvicorn tts_app:app --host 127.0.0.1 --port 8010"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\tts_server",
+        "env": {
+          "GOOGLE_APPLICATION_CREDENTIALS": "${workspaceFolder}\\keys\\gyminai-tts-eb197f518d51.json"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "group": "demo",
+        "clear": true
+      }
+    },
+    {
+      "label": "Backend API",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        ". '${workspaceFolder}\\venv_united\\Scripts\\Activate.ps1'; python -m uvicorn server_ipc:app --host 127.0.0.1 --port 8000"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\backend",
+        "env": {
+          "SQUAT_CONFIG_JSON": "${workspaceFolder}\\\\backend\\\\config.json"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "group": "demo",
+        "clear": true
+      }
+    },
+    {
+      "label": "Frontend UI",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        ". '${workspaceFolder}\\venv_united\\Scripts\\Activate.ps1'; python -m streamlit run app.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\frontend"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "group": "demo",
+        "clear": true
+      }
+    },
+    {
+      "label": "Firestore Writer",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoExit",
+        "-Command",
+        ". '${workspaceFolder}\\venv_firebase\\Scripts\\Activate.ps1'; python -m uvicorn firestore_writer:app --host 127.0.0.1 --port 8765"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "FIREBASE_CRED_JSON": "${workspaceFolder}\\keys\\gyminai-tts-eb197f518d51.json",
+          "GOOGLE_APPLICATION_CREDENTIALS": "${workspaceFolder}\\keys\\gyminai-tts-eb197f518d51.json"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "group": "demo",
+        "clear": true
+      }
+    },
+    {
+      "label": "Run Demo",
+      "dependsOn": [
+        "TTS Server",
+        "Backend API",
+        "Frontend UI",
+        "Firestore Writer"
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    }
+  ]
+}

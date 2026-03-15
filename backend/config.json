@@ -1,0 +1,66 @@
+{
+  "thresholds": {
+    "stand_angle": 160.0,
+    "bottom_angle": 110.0,
+    "ascend_start_angle": 120.0,
+    "rep_end_angle": 160.0,
+    "lunge_diff_angle": 25.0,
+    "bow_trunk_angle": 40.0,
+    "confidence_good": 0.5,
+    "fast_rep_sec": 1.5
+  },
+  "gate": {
+    "vote_window": 4,
+    "squat_threshold": 2
+  },
+  "smooth": {
+    "landmark_alpha": 0.7,
+    "stand_ema_alpha": 0.9
+  },
+  "log": {
+    "log_every_n": 3,
+    "workout_log_maxlen": 5000
+  },
+  "media": {
+    "camera_index": 0,
+    "camera_backend": "DSHOW",
+    "camera_scan": false,
+    "camera_scan_max": 6,
+    "camera_reopen_sec": 2.0,
+    "rotate_90_cw": true,
+    "headless": true,
+    "min_brightness": 30.0,
+    "min_foot_visibility": 0.25,
+    "mp_min_detection_conf": 0.6,
+    "mp_min_tracking_conf": 0.6
+  },
+  "depth": {
+    "target_ratio_of_leg": 0.32,
+    "ema_alpha": 0.9,
+    "ref_leg_cm": 70.0,
+    "scale_clip_min": 0.9,
+    "scale_clip_max": 1.1
+  },
+  "workout": {
+    "preset_name": "Demo",
+    "target_sets": 2,
+    "target_reps_per_set": 5,
+    "rest_seconds": 10,
+    "auto_start_next_set": true,
+    "calibrate_seconds": 5.0,
+    "ready_hold_sec": 1.0,
+    "start_gesture_hold_sec": 1.0,
+    "stop_gesture_hold_sec": 3.0,
+    "gesture_cooldown_sec": 3.0,
+    "fun_features_enabled": true,
+    "fun_cooldown_sec": 15.0,
+    "fun_slacker_sec": 12.0,
+    "fun_flex_hold_sec": 0.7,
+    "fun_victory_hold_sec": 0.7,
+    "fun_min_vis": 0.5
+  },
+  "user": {
+    "height_cm": null,
+    "inseam_cm": null
+  }
+}

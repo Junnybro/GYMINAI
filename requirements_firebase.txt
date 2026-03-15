@@ -1,0 +1,9 @@
+# requirements_firebase.txt
+# venv_firebase: Firestore writer microservice
+# Keep firebase-admin isolated here to avoid protobuf conflicts with mediapipe.
+
+fastapi>=0.110
+uvicorn[standard]>=0.23
+pydantic>=2.5
+
+firebase-admin>=6.5

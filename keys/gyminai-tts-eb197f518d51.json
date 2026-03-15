@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gyminai-tts",
+  "private_key_id": "eb197f518d51bec8ffa96be7691a963a19936b25",
+  "private_key": "여러분의 키를 입력하세요",
+  "client_email": "tts-manager@gyminai-tts.iam.gserviceaccount.com",
+  "client_id": "113620558003395516487",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/tts-manager%40gyminai-tts.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

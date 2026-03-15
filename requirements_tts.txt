@@ -1,0 +1,9 @@
+# requirements_tts.txt
+# venv_tts: TTS microservice (Google Cloud Text-to-Speech)
+
+fastapi>=0.110
+uvicorn[standard]>=0.23
+requests>=2.31
+pydantic>=2.5
+
+google-cloud-texttospeech>=2.16

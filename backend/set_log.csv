@@ -1,0 +1,3 @@
+﻿set_index,preset_name,target_reps,completed_reps,good_attempts,bad_attempts,avg_depth,max_depth,top_issues,planned_rest_seconds,set_duration_sec,actual_rest_sec,ts
+1,Demo,5,5,5,2,0.10431033747442327,0.12397438337270572,"{'Shaking': 5, 'Knee In': 1}",10,53.23400000000038,10.015999999999622,1767164876.1248686
+2,Demo,5,5,5,0,0.10231179820862113,0.10977556534907307,{},10,29.84299999999712,,1767164915.9845994
